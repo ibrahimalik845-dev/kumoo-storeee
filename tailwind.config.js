@@ -1,0 +1,1 @@
+module.exports={content:['./app/**/*.js','./components/**/*.js'],theme:{extend:{colors:{ink:'#111110',bone:'#F8F6F1',beige:'#CDBFA6',stone:'#8A857B',sage:'#7FA37C'},fontFamily:{sans:['"Helvetica Neue"','Helvetica','Arial','sans-serif']}}},plugins:[]};
